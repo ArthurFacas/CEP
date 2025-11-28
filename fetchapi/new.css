@@ -1,0 +1,32 @@
+
+
+form{
+    margin-top: 400px;
+    width: 300px;
+    margin: 0 auto;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(202, 183, 183, 0.575);
+    border-color: gray;
+    color: rgb(24, 24, 24);
+
+    
+}
+
+form div{
+    margin-bottom: 15px;
+}
+
+.neco{
+
+    margin-top: 130px;
+}
+
+body{
+    background-color: rgba(145, 132, 132, 0.452);
+}
+
+form input{
+    background-color: rgba(145, 132, 132, 0.452);
+}
